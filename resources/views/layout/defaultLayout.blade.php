@@ -16,8 +16,7 @@
     </main>
     <footer>
         @include("partials/utilitybar")
-        @include("partials/footerLinks")
-        @include("partials/socialbar")
+        @include("partials/footer")
     </footer>
 </body>
 </html>

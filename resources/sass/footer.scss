@@ -1,0 +1,51 @@
+.socialLabel {
+    margin-bottom: 0rem;
+    margin-right: 1rem;
+    color: rgb(56, 128, 241);
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.footerTitle {
+    font-size: 1rem;
+    color: white;
+    font-weight: bold;
+}
+
+.footerLinks {
+    font-size: 0.75rem;
+    color: rgb(120, 120, 120);
+}
+
+.containerBgFooter {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+    overflow: hidden; /* mi consente di nascondere il logo che sborda */
+}
+
+.containerBgFooter2 {
+    background-color: rgb(48, 48, 48);
+}
+
+.footerLogo {
+    position: absolute;
+    height: 150%;
+    right: 0;
+    transform: translateY(-20%);
+}
+
+.containerBgDark {
+    background-color: rgb(28, 28, 28);
+}
+
+.btnSignUp {
+    background-color: rgb(48, 48, 48);
+    color: white;
+    border: 0.125rem solid;
+    border-color: rgb(56, 128, 241);
+    width: 10rem;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 0.75rem 0rem;
+}
