@@ -4,7 +4,7 @@
     Comics
 @endsection
 
-@section('comics')
+@section('contenuto')
     @php
         $comics = config('comics');
     @endphp

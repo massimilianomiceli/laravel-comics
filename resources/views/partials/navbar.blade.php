@@ -1,8 +1,8 @@
 @php
     $links = [
         ['text' => 'characters', 'url' => '#', 'active' => false],
-        ['text' => 'comics', 'url' => '#', 'active' => true],
-        ['text' => 'movies', 'url' => '#', 'active' => false],
+        ['text' => 'comics', 'url' => '/', 'active' => false],
+        ['text' => 'movies', 'url' => '/movies', 'active' => false],
         ['text' => 'tv', 'url' => '#', 'active' => false],
         ['text' => 'games', 'url' => '#', 'active' => false],
         ['text' => 'collectibles', 'url' => '#', 'active' => false],
