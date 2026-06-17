@@ -8,15 +8,17 @@
     @vite(['resources/sass/app.scss', 'resources/js/app.js'])
 </head>
 <body>
-    <header>
-        @include("partials/navbar")
-    </header>
-    <main>
-        @yield("contenuto")    
-    </main>
-    <footer>
-        @include("partials/utilitybar")
-        @include("partials/footer")
-    </footer>
+    <div class="container-fluid p-0">
+        <header>
+            @include("partials/navbar")
+        </header>
+        <main>
+            @yield("comics")    
+        </main>
+        <footer>
+            @include("partials/utilitybar")
+            @include("partials/footer")
+        </footer>
+    </div>
 </body>
 </html>
